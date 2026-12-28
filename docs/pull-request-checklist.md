@@ -39,4 +39,4 @@ Use this checklist proportionally to the risk and size of the change. Not every 
 
 ## Risk-based review depth
 
-A typo fix usually needs a lightweight check. Changes to authentication, authorization, cryptography, data deletion, migrations, deployment, or access controls deserve deeper tests. Do not treat this checklist as a substitute for domain expertise.
+A typo fix usually needs a lightweight check. Changes to authentication, authorization, cryptography, data deletion, migrations, deployment, or access controls deserve deeper review and appropriate tests. Do not treat this checklist as a substitute for domain expertise.
